@@ -35,7 +35,7 @@ export const experience = [
     company: 'Fusion Solution Co., Ltd',
     logo: companyLogo,
     position: 'Software Developer',
-    period: 'Feb 2025 — Present',
+    period: 'Aug 2024 — Present',
     summary:
       'Developing and maintaining JARVIZ, a multi-tenant workforce management and HR operations platform, across both the ASP.NET Core backend and Vue.js frontend applications.',
   },

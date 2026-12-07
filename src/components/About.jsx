@@ -18,7 +18,7 @@ export default function About() {
           <Reveal variant="left" className="about__text">
             <p>
               I'm a full-stack developer based in Myanmar, currently working at Fusion Solution
-              Co., Ltd since February 2025. I enjoy turning business requirements into clean,
+              Co., Ltd since August 2024. I enjoy turning business requirements into clean,
               maintainable software — building intuitive user interfaces with React and Vue.js,
               and robust backends with C#, ASP.NET Core Web API and Entity Framework Core.
             </p>
