@@ -37,7 +37,7 @@ export const experience = [
     position: 'Software Developer',
     period: 'Aug 2024 — Present',
     summary:
-      'Developing and maintaining JARVIZ, a multi-tenant workforce management and HR operations platform, across both the ASP.NET Core backend and Vue.js frontend applications.',
+      'Developing and maintaining JARVIZ, a multi-tenant workforce management and HR operations platform, across both the ASP.NET Core backend and React.js frontend applications.',
   },
 ];
 
